@@ -1,4 +1,4 @@
-# 💫 About Me:
+# 💫 About Me:  (Offline)
 I am currently learning MERN Stack.<br>I have hands-on experience with Fronted.<br> I am actively looking for an internship where I can learn, build and gain exp.
 
 
